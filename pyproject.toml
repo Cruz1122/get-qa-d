@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "get-qa-d"
+version = "0.1.0"
+description = "Contextual QA agent and live exploratory copilot"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+get-qad = "getqad.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["getqad*"]

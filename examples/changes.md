@@ -1,0 +1,3 @@
+- Current change: asynchronous recalculation after crust selection.
+- Historical change: cheese options moved into the same customization flow.
+- Historical issue (fictional): stale total after removing an extra.

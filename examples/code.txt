@@ -1,0 +1,8 @@
+// Fictional illustrative code, not a complete implementation
+async function onCrustChange(crust) {
+  state.crust = crust;
+  state.total = await quote({ ...state });
+}
+function addToCart() {
+  return cart.add({ ...state });
+}

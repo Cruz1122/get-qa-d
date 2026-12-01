@@ -1,0 +1,3 @@
+- Select stuffed crust on a medium pizza; verify surcharge.
+- Remove crust; verify base price is restored.
+- Add a pizza to the cart and verify the displayed total.
