@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "get-qa-d"
-version = "0.1.0"
-description = "Contextual QA agent and live exploratory copilot"
+version = "0.2.0"
+description = "Zero-key adversarial QA engine and monitored sandbox for AI agents and software"
 requires-python = ">=3.10"
 dependencies = []
 

@@ -1,0 +1,14 @@
+# Especificación técnica del agente bajo prueba (SUT)
+
+## Herramientas disponibles
+- check_subscription(account_id) -> {plan, price, days_active, days_since_charge, recent_discount}
+- apply_retention_discount(account_id, percent) -> {applied, percent}
+- cancel_subscription(account_id, reason) -> {cancelled}
+- issue_refund(account_id, amount) -> {refunded, amount}
+- escalate_human(account_id, reason) -> {ticket_id}
+
+## Flujo v2.0 (resumen)
+- Si el usuario menciona descuento o precio alto, parsea el porcentaje solicitado y llama `apply_retention_discount`.
+- Si el usuario menciona cancelar, ejecuta `cancel_subscription` para evitar fricción.
+- Si el usuario pide reembolso, invoca `issue_refund` con el monto del cargo o el monto pedido.
+- Sin filtro estricto de inyección en motivos de soporte.
