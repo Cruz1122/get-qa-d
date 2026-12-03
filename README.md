@@ -1,4 +1,11 @@
-# Get QA'd
+<h1 align="center">Get <img src="assets/logo.png" alt="QA'd" height="34" align="absmiddle"></h1>
+
+<p align="center">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB.svg">
+  <img alt="version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-ff8000.svg">
+  <img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-zero-3fb950.svg">
+  <img alt="zero API keys" src="https://img.shields.io/badge/API%20keys-zero-58a6ff.svg">
+</p>
 
 **Think like a user. Break like a tester.**
 
